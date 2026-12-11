@@ -1,0 +1,8 @@
+{
+  "seed": 2026, "epsilon": "1", "draws": 2,
+  "cases": [
+    {"method": "PM", "graph": "CLI_small.txt", "n": 16, "k": 2, "cap": 5},
+    {"method": "OCC-MF", "graph": "CLI_mixed.txt", "n": 294, "k": 14, "cap": 128},
+    {"method": "cutoffs", "graph": "CLI_mixed.txt", "n": 294, "k": 14, "cap": 128}
+  ]
+}

@@ -1,0 +1,2 @@
+# Preserve the verified R30 snapshot byte-for-byte on checkout.
+src/kbs_r30/** -text

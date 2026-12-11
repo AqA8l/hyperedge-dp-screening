@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/*
+!data/README.md
+results/
+*.log
+.env*
+*.sqlite*
+*.db

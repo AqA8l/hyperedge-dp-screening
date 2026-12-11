@@ -1,0 +1,292 @@
+{
+  "1106:110:128:1/2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "1106:110:128:1:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1106:110:128:1:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1106:110:128:1:50": [
+    "mixed low-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "1106:110:128:2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "1106:110:128:4:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1106:110:128:4:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1106:110:128:4:50": [
+    "mixed high-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "1106:110:128:8:50": [
+    "mixed high-budget fixed tables"
+  ],
+  "1106:55:128:1/2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "1106:55:128:1:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1106:55:128:1:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1106:55:128:1:50": [
+    "mixed low-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "1106:55:128:2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "1106:55:128:4:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1106:55:128:4:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1106:55:128:4:50": [
+    "mixed high-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "1106:55:128:8:50": [
+    "mixed high-budget fixed tables"
+  ],
+  "1718:171:512:1/2:50": [
+    "large-scale fixed tables"
+  ],
+  "1718:171:512:1:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1718:171:512:1:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1718:171:512:1:50": [
+    "large-scale fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "1718:171:512:2:50": [
+    "large-scale fixed tables"
+  ],
+  "1718:171:512:4:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1718:171:512:4:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1718:171:512:4:50": [
+    "large-scale fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "1718:171:512:8:50": [
+    "large-scale fixed tables"
+  ],
+  "1718:85:512:1/2:50": [
+    "large-scale fixed tables"
+  ],
+  "1718:85:512:1:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1718:85:512:1:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1718:85:512:1:50": [
+    "large-scale fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "1718:85:512:2:50": [
+    "large-scale fixed tables"
+  ],
+  "1718:85:512:4:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1718:85:512:4:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "1718:85:512:4:50": [
+    "large-scale fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "1718:85:512:8:50": [
+    "large-scale fixed tables"
+  ],
+  "294:14:128:1/2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "294:14:128:1:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "294:14:128:1:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "294:14:128:1:50": [
+    "mixed low-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "294:14:128:2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "294:14:128:4:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "294:14:128:4:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "294:14:128:4:50": [
+    "mixed high-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "294:14:128:8:50": [
+    "mixed high-budget fixed tables"
+  ],
+  "294:29:128:1/2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "294:29:128:1:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "294:29:128:1:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "294:29:128:1:50": [
+    "mixed low-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "294:29:128:2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "294:29:128:4:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "294:29:128:4:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "294:29:128:4:50": [
+    "mixed high-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "294:29:128:8:50": [
+    "mixed high-budget fixed tables"
+  ],
+  "423:21:128:1/2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "423:21:128:1:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "423:21:128:1:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "423:21:128:1:50": [
+    "mixed low-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "423:21:128:2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "423:21:128:4:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "423:21:128:4:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "423:21:128:4:50": [
+    "mixed high-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "423:21:128:8:50": [
+    "mixed high-budget fixed tables"
+  ],
+  "423:42:128:1/2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "423:42:128:1:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "423:42:128:1:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "423:42:128:1:50": [
+    "mixed low-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "423:42:128:2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "423:42:128:4:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "423:42:128:4:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "423:42:128:4:50": [
+    "mixed high-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "423:42:128:8:50": [
+    "mixed high-budget fixed tables"
+  ],
+  "580:29:256:1/2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "580:29:256:1:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "580:29:256:1:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "580:29:256:1:50": [
+    "mixed low-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "580:29:256:2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "580:29:256:4:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "580:29:256:4:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "580:29:256:4:50": [
+    "mixed high-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "580:29:256:8:50": [
+    "mixed high-budget fixed tables"
+  ],
+  "580:58:256:1/2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "580:58:256:1:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "580:58:256:1:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "580:58:256:1:50": [
+    "mixed low-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "580:58:256:2:50": [
+    "mixed low-budget fixed tables"
+  ],
+  "580:58:256:4:100": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "580:58:256:4:25": [
+    "cutoff sensitivity fixed tables"
+  ],
+  "580:58:256:4:50": [
+    "mixed high-budget fixed tables",
+    "cutoff sensitivity fixed tables"
+  ],
+  "580:58:256:8:50": [
+    "mixed high-budget fixed tables"
+  ]
+}

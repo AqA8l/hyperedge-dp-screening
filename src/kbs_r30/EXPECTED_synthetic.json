@@ -1,0 +1,3583 @@
+{
+  "checks": 1911,
+  "graphs": [
+    {
+      "B0": 25,
+      "K": 3,
+      "canonical_sha256": "31dab3c07bbf2dadde1658ed2d27fd9e7ef5d29266d0011820a88adfcc74771a",
+      "edges": 67,
+      "graph": "Small",
+      "jobs": [
+        {
+          "fair_word_bits": 15264,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "1/2",
+            "graph": "Synthetic-Small",
+            "index": 0,
+            "methods": [
+              "PM"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "PM": {
+              "A": {
+                "IR": 0.7232302201070792,
+                "IR_selector_SE": 0.06268074078864537,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.35083333333333333,
+                "additional_infections_selector_SE": 0.11707369473968096,
+                "excess_IR": 0.40428937259923176,
+                "excess_IR_selector_SE": 0.13491206820193707,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 6045417,
+                "score_sum": 4863,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.7470715166461159,
+                "IR_selector_SE": 0.06470914045441932,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.3463888888888889,
+                "additional_infections_selector_SE": 0.11662025090785347,
+                "excess_IR": 0.43178670360110805,
+                "excess_IR_selector_SE": 0.1453715039017564,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 24022188,
+                "score_sum": 9694,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.7275602409638554,
+                "IR_selector_SE": 0.06316037153579605,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.34194444444444444,
+                "additional_infections_selector_SE": 0.11649579638824606,
+                "excess_IR": 0.4049342105263158,
+                "excess_IR_selector_SE": 0.1379555483545019,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 5966553,
+                "score_sum": 4831,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "1/2",
+            "graph": "Synthetic-Small",
+            "index": 1,
+            "methods": [
+              "HD-JOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-JOINT": {
+              "A": {
+                "IR": 0.6937834622248662,
+                "IR_selector_SE": 0.05435374439607758,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 0.29583333333333334,
+                "additional_infections_selector_SE": 0.10152071592200712,
+                "excess_IR": 0.3409090909090909,
+                "excess_IR_selector_SE": 0.11698930131857416,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 5540735,
+                "score_sum": 4665,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.717786683107275,
+                "IR_selector_SE": 0.05566394999187658,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 0.2936111111111111,
+                "additional_infections_selector_SE": 0.10031880765202646,
+                "excess_IR": 0.3659972299168975,
+                "excess_IR_selector_SE": 0.12505114527260916,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 22078932,
+                "score_sum": 9314,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.7001506024096386,
+                "IR_selector_SE": 0.05398453959079772,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 0.29138888888888886,
+                "additional_infections_selector_SE": 0.09957148413413801,
+                "excess_IR": 0.3450657894736842,
+                "excess_IR_selector_SE": 0.11791359963253185,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 5499669,
+                "score_sum": 4649,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "1/2",
+            "graph": "Synthetic-Small",
+            "index": 2,
+            "methods": [
+              "HD-FASTJOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-FASTJOINT": {
+              "A": {
+                "IR": 0.7067221891731112,
+                "IR_selector_SE": 0.029390119328332447,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.32,
+                "additional_infections_selector_SE": 0.054894211767696495,
+                "excess_IR": 0.3687580025608195,
+                "excess_IR_selector_SE": 0.06325837463626996,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 5674666,
+                "score_sum": 4752,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.7315043156596794,
+                "IR_selector_SE": 0.027414186705512832,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.31833333333333336,
+                "additional_infections_selector_SE": 0.04940645648482424,
+                "excess_IR": 0.39681440443213295,
+                "excess_IR_selector_SE": 0.06158699561820196,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 22619422,
+                "score_sum": 9492,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.713855421686747,
+                "IR_selector_SE": 0.024976400532081784,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 0.31666666666666665,
+                "additional_infections_selector_SE": 0.046067583203617514,
+                "excess_IR": 0.375,
+                "excess_IR_selector_SE": 0.054553716951652315,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 5637528,
+                "score_sum": 4740,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 15264,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "1",
+            "graph": "Synthetic-Small",
+            "index": 3,
+            "methods": [
+              "PM"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "PM": {
+              "A": {
+                "IR": 0.7806365258774539,
+                "IR_selector_SE": 0.08663629033243715,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 0.45805555555555555,
+                "additional_infections_selector_SE": 0.16181733783202984,
+                "excess_IR": 0.5278489116517285,
+                "excess_IR_selector_SE": 0.18647324462077702,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 7142517,
+                "score_sum": 5249,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8135018495684341,
+                "IR_selector_SE": 0.08563279546341263,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 0.4661111111111111,
+                "additional_infections_selector_SE": 0.15432932693517254,
+                "excess_IR": 0.5810249307479224,
+                "excess_IR_selector_SE": 0.19237727734301285,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 28783310,
+                "score_sum": 10556,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.7992469879518073,
+                "IR_selector_SE": 0.0803652145181804,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.4741666666666667,
+                "additional_infections_selector_SE": 0.14822917344464384,
+                "excess_IR": 0.5615131578947369,
+                "excess_IR_selector_SE": 0.17553454750023614,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 7254629,
+                "score_sum": 5307,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "1",
+            "graph": "Synthetic-Small",
+            "index": 4,
+            "methods": [
+              "HD-JOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-JOINT": {
+              "A": {
+                "IR": 0.7004759071980964,
+                "IR_selector_SE": 0.02850740145048663,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 0.30833333333333335,
+                "additional_infections_selector_SE": 0.053245490931408915,
+                "excess_IR": 0.3553137003841229,
+                "excess_IR_selector_SE": 0.061358440253864305,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 5573582,
+                "score_sum": 4710,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.7297318125770653,
+                "IR_selector_SE": 0.026367727262306507,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.3151388888888889,
+                "additional_infections_selector_SE": 0.04752050402162351,
+                "excess_IR": 0.3928324099722992,
+                "excess_IR_selector_SE": 0.05923608534551406,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 22503289,
+                "score_sum": 9469,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.7167168674698795,
+                "IR_selector_SE": 0.02491502833547392,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.3219444444444444,
+                "additional_infections_selector_SE": 0.04595438559654079,
+                "excess_IR": 0.38125,
+                "excess_IR_selector_SE": 0.054419667153798305,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 5682547,
+                "score_sum": 4759,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "1",
+            "graph": "Synthetic-Small",
+            "index": 5,
+            "methods": [
+              "HD-FASTJOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-FASTJOINT": {
+              "A": {
+                "IR": 0.7590719809637121,
+                "IR_selector_SE": 0.06318711722932088,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 0.4177777777777778,
+                "additional_infections_selector_SE": 0.1180194934027649,
+                "excess_IR": 0.4814340588988476,
+                "excess_IR_selector_SE": 0.13600197703263558,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 6648090,
+                "score_sum": 5104,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.7836004932182491,
+                "IR_selector_SE": 0.0606268765255391,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 0.4122222222222222,
+                "additional_infections_selector_SE": 0.10926310413824936,
+                "excess_IR": 0.5138504155124654,
+                "excess_IR_selector_SE": 0.13620054532468756,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 26311222,
+                "score_sum": 10168,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.7626506024096386,
+                "IR_selector_SE": 0.054662381949445726,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.4066666666666667,
+                "additional_infections_selector_SE": 0.10082172670675546,
+                "excess_IR": 0.48157894736842105,
+                "excess_IR_selector_SE": 0.11939415004747357,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 6509828,
+                "score_sum": 5064,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 15264,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "2",
+            "graph": "Synthetic-Small",
+            "index": 6,
+            "methods": [
+              "PM"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "PM": {
+              "A": {
+                "IR": 0.7645746579417013,
+                "IR_selector_SE": 0.011303774340071305,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.4280555555555556,
+                "additional_infections_selector_SE": 0.02111293851739985,
+                "excess_IR": 0.4932778489116517,
+                "excess_IR_selector_SE": 0.02432989073708049,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 6611803,
+                "score_sum": 5141,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.7988594327990136,
+                "IR_selector_SE": 0.011992847821524306,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.43972222222222224,
+                "additional_infections_selector_SE": 0.021613776851680474,
+                "excess_IR": 0.5481301939058172,
+                "excess_IR_selector_SE": 0.02694238111705322,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 26881652,
+                "score_sum": 10366,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.7868975903614458,
+                "IR_selector_SE": 0.01634365770983758,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 0.4513888888888889,
+                "additional_infections_selector_SE": 0.030144968664811533,
+                "excess_IR": 0.5345394736842105,
+                "excess_IR_selector_SE": 0.03569798920832944,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 6833989,
+                "score_sum": 5225,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "2",
+            "graph": "Synthetic-Small",
+            "index": 7,
+            "methods": [
+              "HD-JOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-JOINT": {
+              "A": {
+                "IR": 0.728138013087448,
+                "IR_selector_SE": 0.03845945364781666,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.36,
+                "additional_infections_selector_SE": 0.07183371286886645,
+                "excess_IR": 0.4148527528809219,
+                "excess_IR_selector_SE": 0.0827789264814082,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 6042860,
+                "score_sum": 4896,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.747996300863132,
+                "IR_selector_SE": 0.033541168872147635,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.34805555555555556,
+                "additional_infections_selector_SE": 0.060448639900692734,
+                "excess_IR": 0.43386426592797783,
+                "excess_IR_selector_SE": 0.07535149018091891,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 23693678,
+                "score_sum": 9706,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.7243975903614458,
+                "IR_selector_SE": 0.02699720599368797,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.33611111111111114,
+                "additional_infections_selector_SE": 0.049794846610580035,
+                "excess_IR": 0.3980263157894737,
+                "excess_IR_selector_SE": 0.05896758151252898,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 5808126,
+                "score_sum": 4810,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "2",
+            "graph": "Synthetic-Small",
+            "index": 8,
+            "methods": [
+              "HD-FASTJOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-FASTJOINT": {
+              "A": {
+                "IR": 0.6969066032123736,
+                "IR_selector_SE": 0.05786884232851546,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.3016666666666667,
+                "additional_infections_selector_SE": 0.10808613772692721,
+                "excess_IR": 0.34763124199743917,
+                "excess_IR_selector_SE": 0.12455508828967285,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 5603204,
+                "score_sum": 4686,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.7286528976572133,
+                "IR_selector_SE": 0.06035489821611369,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.31319444444444444,
+                "additional_infections_selector_SE": 0.10877293878504045,
+                "excess_IR": 0.39040858725761773,
+                "excess_IR_selector_SE": 0.13558953588162936,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 22809267,
+                "score_sum": 9455,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.7182228915662651,
+                "IR_selector_SE": 0.059404012764055394,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 0.32472222222222225,
+                "additional_infections_selector_SE": 0.10956740132036885,
+                "excess_IR": 0.38453947368421054,
+                "excess_IR_selector_SE": 0.12975086998464733,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 5802529,
+                "score_sum": 4769,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 15264,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "4",
+            "graph": "Synthetic-Small",
+            "index": 9,
+            "methods": [
+              "PM"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "PM": {
+              "A": {
+                "IR": 0.7852468768590125,
+                "IR_selector_SE": 0.07320337050086978,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.16666666666666666,
+                "additional_infections_per_seed": 0.4666666666666667,
+                "additional_infections_selector_SE": 0.13672762867995789,
+                "excess_IR": 0.5377720870678617,
+                "excess_IR_selector_SE": 0.1575606476465584,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 4,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 7151310,
+                "score_sum": 5280,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8245221948212084,
+                "IR_selector_SE": 0.08102970034019634,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.16666666666666666,
+                "additional_infections_per_seed": 0.48597222222222225,
+                "additional_infections_selector_SE": 0.1460335266131094,
+                "excess_IR": 0.6057825484764543,
+                "excess_IR_selector_SE": 0.18203625201080118,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 4,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 29446297,
+                "score_sum": 10699,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8161144578313253,
+                "IR_selector_SE": 0.08676907872168126,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 0.5052777777777778,
+                "additional_infections_selector_SE": 0.16004074519776765,
+                "excess_IR": 0.5983552631578948,
+                "excess_IR_selector_SE": 0.18952193510261958,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 7590349,
+                "score_sum": 5419,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "4",
+            "graph": "Synthetic-Small",
+            "index": 10,
+            "methods": [
+              "HD-JOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-JOINT": {
+              "A": {
+                "IR": 0.699881023200476,
+                "IR_selector_SE": 0.0789884469085289,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.30722222222222223,
+                "additional_infections_selector_SE": 0.1475328658369301,
+                "excess_IR": 0.354033290653009,
+                "excess_IR_selector_SE": 0.17001226536906155,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 5748174,
+                "score_sum": 4706,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.718788532675709,
+                "IR_selector_SE": 0.07793136258172365,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.29541666666666666,
+                "additional_infections_selector_SE": 0.14044963345283973,
+                "excess_IR": 0.3682479224376731,
+                "excess_IR_selector_SE": 0.17507572037057584,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 22515183,
+                "score_sum": 9327,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.6959337349397591,
+                "IR_selector_SE": 0.07234827527394105,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.2836111111111111,
+                "additional_infections_selector_SE": 0.13344237439415793,
+                "excess_IR": 0.3358552631578947,
+                "excess_IR_selector_SE": 0.1580238644141344,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 5511493,
+                "score_sum": 4621,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "4",
+            "graph": "Synthetic-Small",
+            "index": 11,
+            "methods": [
+              "HD-FASTJOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-FASTJOINT": {
+              "A": {
+                "IR": 0.6548185603807257,
+                "IR_selector_SE": 0.03001795006839143,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.22305555555555556,
+                "additional_infections_selector_SE": 0.056066860072184435,
+                "excess_IR": 0.25704225352112675,
+                "excess_IR_selector_SE": 0.06460969790648655,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 4877157,
+                "score_sum": 4403,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.6758631319358817,
+                "IR_selector_SE": 0.030478023063464053,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.21805555555555556,
+                "additional_infections_selector_SE": 0.05492817045437633,
+                "excess_IR": 0.27181440443213295,
+                "excess_IR_selector_SE": 0.06847001857193726,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 19345530,
+                "score_sum": 8770,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.6576807228915663,
+                "IR_selector_SE": 0.02952460279370898,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.21305555555555555,
+                "additional_infections_selector_SE": 0.054456489597285454,
+                "excess_IR": 0.2523026315789474,
+                "excess_IR_selector_SE": 0.06448794820731173,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 4796497,
+                "score_sum": 4367,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 15264,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "8",
+            "graph": "Synthetic-Small",
+            "index": 12,
+            "methods": [
+              "PM"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "PM": {
+              "A": {
+                "IR": 0.8118679357525282,
+                "IR_selector_SE": 0.05327859317286626,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 0.5163888888888889,
+                "additional_infections_selector_SE": 0.09951257235954243,
+                "excess_IR": 0.5950704225352113,
+                "excess_IR_selector_SE": 0.11467517941560587,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 7546425,
+                "score_sum": 5459,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8469482120838471,
+                "IR_selector_SE": 0.05728307885002143,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 0.5263888888888889,
+                "additional_infections_selector_SE": 0.1032368376608164,
+                "excess_IR": 0.6561634349030471,
+                "excess_IR_selector_SE": 0.1286885788015717,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 30609402,
+                "score_sum": 10990,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8329819277108433,
+                "IR_selector_SE": 0.06010092910670384,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 0.5363888888888889,
+                "additional_infections_selector_SE": 0.1108528247968093,
+                "excess_IR": 0.6351973684210527,
+                "excess_IR_selector_SE": 0.13127308199622154,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 7767433,
+                "score_sum": 5531,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "8",
+            "graph": "Synthetic-Small",
+            "index": 13,
+            "methods": [
+              "HD-JOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-JOINT": {
+              "A": {
+                "IR": 0.7439024390243902,
+                "IR_selector_SE": 0.07466110170884879,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.3894444444444444,
+                "additional_infections_selector_SE": 0.13945034663619427,
+                "excess_IR": 0.44878361075544176,
+                "excess_IR_selector_SE": 0.16069822275617776,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 6444020,
+                "score_sum": 5002,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.7723489519112207,
+                "IR_selector_SE": 0.07681860416122335,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.39194444444444443,
+                "additional_infections_selector_SE": 0.1384441954994492,
+                "excess_IR": 0.4885734072022161,
+                "excess_IR_selector_SE": 0.1725758669660724,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 25855326,
+                "score_sum": 10022,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.7560240963855421,
+                "IR_selector_SE": 0.07462872409830519,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 0.39444444444444443,
+                "additional_infections_selector_SE": 0.13764853555909626,
+                "excess_IR": 0.46710526315789475,
+                "excess_IR_selector_SE": 0.16300484474103502,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 6484266,
+                "score_sum": 5020,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 25,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 67,
+            "epsilon": "8",
+            "graph": "Synthetic-Small",
+            "index": 14,
+            "methods": [
+              "HD-FASTJOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-FASTJOINT": {
+              "A": {
+                "IR": 0.8117192147531231,
+                "IR_selector_SE": 0.08399476255671526,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.5161111111111111,
+                "additional_infections_selector_SE": 0.1568835509531537,
+                "excess_IR": 0.5947503201024328,
+                "excess_IR_selector_SE": 0.18078770276291722,
+                "oracle_sum": 1681,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 7686674,
+                "score_sum": 5458,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8343865598027127,
+                "IR_selector_SE": 0.08474277187510833,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 0.50375,
+                "additional_infections_selector_SE": 0.15272530664602857,
+                "excess_IR": 0.6279432132963989,
+                "excess_IR_selector_SE": 0.19037780606845664,
+                "oracle_sum": 3244,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 30212859,
+                "score_sum": 10827,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8085843373493976,
+                "IR_selector_SE": 0.08095347656212223,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 0.4913888888888889,
+                "additional_infections_selector_SE": 0.14931419010346988,
+                "excess_IR": 0.5819078947368421,
+                "excess_IR_selector_SE": 0.17681943564884592,
+                "oracle_sum": 1660,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 7423245,
+                "score_sum": 5369,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.6948152141582391,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.2977604166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.3431298015364917
+            },
+            "AB": {
+              "IR": 0.7213894882860666,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30010416666666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.37409106648199447
+            },
+            "B": {
+              "IR": 0.7061464608433735,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 0.30244791666666665,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.35816200657894737
+            }
+          },
+          "worlds_generated": 0
+        }
+      ],
+      "map_sha256": "2ec65b447ec2010d53ae4ed645b466ca8878607b3bbb4926b34ae4582f9dcfcf",
+      "n": 64,
+      "profile": "A154",
+      "raw_records": 70,
+      "raw_sha256": "c5df2e3194708ea6e671090ae2b2019d5fc80067b8c7202d3b3183d606bf62b7",
+      "reference_sha256": "35567a026fdd6a68d48ab45cf939d1c18b7f2129e560138e15b1c7cae4a2e959",
+      "reference_total": {
+        "A": 24917,
+        "AB": 49924,
+        "B": 25007
+      }
+    },
+    {
+      "B0": 55,
+      "K": 3,
+      "canonical_sha256": "524a1f830c364c13fe805d92737d0b1c15aa5e28a2c90df6627cb64e47923a55",
+      "edges": 68,
+      "graph": "Mixed",
+      "jobs": [
+        {
+          "fair_word_bits": 14144,
+          "internal_selector_outputs": 8,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "1/2",
+            "graph": "Synthetic-Mixed",
+            "index": 0,
+            "methods": [
+              "OCC",
+              "MF"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "MF": {
+              "A": {
+                "IR": 0.775709135755621,
+                "IR_selector_SE": 0.035444792449196794,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.085277777777778,
+                "additional_infections_selector_SE": 0.4151372857855371,
+                "excess_IR": 0.7547712892853439,
+                "excess_IR_selector_SE": 0.03875361033160288,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 269112097,
+                "score_sum": 32707,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8112427416009954,
+                "IR_selector_SE": 0.040467090463362644,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 7.692916666666667,
+                "additional_infections_selector_SE": 0.4336273560318548,
+                "excess_IR": 0.7918143870082343,
+                "excess_IR_selector_SE": 0.044632275895319,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 986656441,
+                "score_sum": 62589,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.7763978382872584,
+                "IR_selector_SE": 0.04392313270228125,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 7.3005555555555555,
+                "additional_infections_selector_SE": 0.4695870920681669,
+                "excess_IR": 0.7533249254758083,
+                "excess_IR_selector_SE": 0.04845544403363336,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 225376858,
+                "score_sum": 29882,
+                "worlds": 300
+              }
+            },
+            "OCC": {
+              "A": {
+                "IR": 0.7849350156531638,
+                "IR_selector_SE": 0.0391112565255135,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.193333333333333,
+                "additional_infections_selector_SE": 0.45807972781715306,
+                "excess_IR": 0.7648584171766414,
+                "excess_IR_selector_SE": 0.04276234364022796,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 275875920,
+                "score_sum": 33096,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8113334715885525,
+                "IR_selector_SE": 0.04349889333893218,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 7.693888888888889,
+                "additional_infections_selector_SE": 0.4661148081785132,
+                "excess_IR": 0.7919144556267155,
+                "excess_IR_selector_SE": 0.047976135334018975,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 988011990,
+                "score_sum": 62596,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.766472666805238,
+                "IR_selector_SE": 0.04838026895078976,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 7.194444444444445,
+                "additional_infections_selector_SE": 0.5172388309383322,
+                "excess_IR": 0.7423756019261637,
+                "excess_IR_selector_SE": 0.05337250032612922,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 220162950,
+                "score_sum": 29500,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": {
+            "A": {
+              "IR": 0.009225879897542928,
+              "IR_selector_SE": 0.005410420400185516,
+              "Overlap": 0.0,
+              "Overlap_selector_SE": 0.0,
+              "additional_infections_per_seed": 0.10805555555555556,
+              "additional_infections_selector_SE": 0.06336804604261724,
+              "excess_IR": 0.010087127891297584,
+              "excess_IR_selector_SE": 0.005915490243580077,
+              "oracle_sum": 10541,
+              "overlap_count_square_sum": 0,
+              "overlap_count_sum": 0,
+              "samples": 4,
+              "score_square_sum": 76861,
+              "score_sum": 389,
+              "worlds": 300
+            },
+            "AB": {
+              "IR": 9.072998755703028e-05,
+              "IR_selector_SE": 0.006953202474651338,
+              "Overlap": 0.0,
+              "Overlap_selector_SE": 0.0,
+              "additional_infections_per_seed": 0.0009722222222222222,
+              "additional_infections_selector_SE": 0.07450742740615278,
+              "excess_IR": 0.00010006861848124428,
+              "excess_IR_selector_SE": 0.007668879765043173,
+              "oracle_sum": 19288,
+              "overlap_count_square_sum": 0,
+              "overlap_count_sum": 0,
+              "samples": 4,
+              "score_square_sum": 215849,
+              "score_sum": 7,
+              "worlds": 600
+            },
+            "B": {
+              "IR": -0.00992517148202037,
+              "IR_selector_SE": 0.01603608629102807,
+              "Overlap": -0.08333333333333333,
+              "Overlap_selector_SE": 0.08333333333333333,
+              "additional_infections_per_seed": -0.10611111111111111,
+              "additional_infections_selector_SE": 0.1714435803247468,
+              "excess_IR": -0.010949323549644577,
+              "excess_IR_selector_SE": 0.017690807417137366,
+              "oracle_sum": 9622,
+              "overlap_count_square_sum": 1,
+              "overlap_count_sum": -1,
+              "samples": 4,
+              "score_square_sum": 322180,
+              "score_sum": -382,
+              "worlds": 300
+            }
+          },
+          "paired_draws": 4,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "1/2",
+            "graph": "Synthetic-Mixed",
+            "index": 1,
+            "methods": [
+              "HD-JOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-JOINT": {
+              "A": {
+                "IR": 0.7821127027796224,
+                "IR_selector_SE": 0.054553418898626964,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 8.160277777777777,
+                "additional_infections_selector_SE": 0.6389417651226965,
+                "excess_IR": 0.7617726376931854,
+                "excess_IR_selector_SE": 0.059646052132603135,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 275838789,
+                "score_sum": 32977,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8279889050186644,
+                "IR_selector_SE": 0.04067049475379216,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 7.872361111111111,
+                "additional_infections_selector_SE": 0.43580694600619063,
+                "excess_IR": 0.8102841948764867,
+                "excess_IR_selector_SE": 0.044856616125980284,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 1027579929,
+                "score_sum": 63881,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8029515693203076,
+                "IR_selector_SE": 0.027859170478642056,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 7.584444444444444,
+                "additional_infections_selector_SE": 0.29784548705054875,
+                "excess_IR": 0.7826186654437056,
+                "excess_IR_selector_SE": 0.03073388424048313,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 239626584,
+                "score_sum": 30904,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "1/2",
+            "graph": "Synthetic-Mixed",
+            "index": 2,
+            "methods": [
+              "HD-FASTJOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-FASTJOINT": {
+              "A": {
+                "IR": 0.8494213072763495,
+                "IR_selector_SE": 0.03430976435954265,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.948611111111111,
+                "additional_infections_selector_SE": 0.40184358457104347,
+                "excess_IR": 0.8353645887356084,
+                "excess_IR_selector_SE": 0.037512625880504004,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 322248125,
+                "score_sum": 35815,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8933015346329324,
+                "IR_selector_SE": 0.018497634797981465,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.572222222222223,
+                "additional_infections_selector_SE": 0.19821243332414806,
+                "excess_IR": 0.8823193046660567,
+                "excess_IR_selector_SE": 0.020401554207654764,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 1189019124,
+                "score_sum": 68920,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8601382249012679,
+                "IR_selector_SE": 0.01801850485454867,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 8.195833333333333,
+                "additional_infections_selector_SE": 0.1926378374560748,
+                "excess_IR": 0.8457062600321027,
+                "excess_IR_selector_SE": 0.019877786483658257,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 274345959,
+                "score_sum": 33105,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 14144,
+          "internal_selector_outputs": 8,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "1",
+            "graph": "Synthetic-Mixed",
+            "index": 3,
+            "methods": [
+              "OCC",
+              "MF"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "MF": {
+              "A": {
+                "IR": 0.819111090029409,
+                "IR_selector_SE": 0.034701953086205856,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 8.59361111111111,
+                "additional_infections_selector_SE": 0.4064369860907733,
+                "excess_IR": 0.8022248729384919,
+                "excess_IR_selector_SE": 0.037941425939393834,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 299806749,
+                "score_sum": 34537,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8619348817917877,
+                "IR_selector_SE": 0.03357148659377978,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 8.23611111111111,
+                "additional_infections_selector_SE": 0.35973712967823573,
+                "excess_IR": 0.847724153705398,
+                "excess_IR_selector_SE": 0.03702692322854668,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 1110593992,
+                "score_sum": 66500,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8304666389524007,
+                "IR_selector_SE": 0.03026417869082594,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 7.878611111111111,
+                "additional_infections_selector_SE": 0.3235576970701413,
+                "excess_IR": 0.8129729419857831,
+                "excess_IR_selector_SE": 0.03338705885841862,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 256425925,
+                "score_sum": 31963,
+                "worlds": 300
+              }
+            },
+            "OCC": {
+              "A": {
+                "IR": 0.819111090029409,
+                "IR_selector_SE": 0.034701953086205856,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 8.59361111111111,
+                "additional_infections_selector_SE": 0.4064369860907733,
+                "excess_IR": 0.8022248729384919,
+                "excess_IR_selector_SE": 0.037941425939393834,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 299806749,
+                "score_sum": 34537,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8619348817917877,
+                "IR_selector_SE": 0.03357148659377978,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 8.23611111111111,
+                "additional_infections_selector_SE": 0.35973712967823573,
+                "excess_IR": 0.847724153705398,
+                "excess_IR_selector_SE": 0.03702692322854668,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 1110593992,
+                "score_sum": 66500,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8304666389524007,
+                "IR_selector_SE": 0.03026417869082594,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 7.878611111111111,
+                "additional_infections_selector_SE": 0.3235576970701413,
+                "excess_IR": 0.8129729419857831,
+                "excess_IR_selector_SE": 0.03338705885841862,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 256425925,
+                "score_sum": 31963,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": {
+            "A": {
+              "IR": 0.0,
+              "IR_selector_SE": 0.0,
+              "Overlap": 0.0,
+              "Overlap_selector_SE": 0.0,
+              "additional_infections_per_seed": 0.0,
+              "additional_infections_selector_SE": 0.0,
+              "excess_IR": 0.0,
+              "excess_IR_selector_SE": 0.0,
+              "oracle_sum": 10541,
+              "overlap_count_square_sum": 0,
+              "overlap_count_sum": 0,
+              "samples": 4,
+              "score_square_sum": 0,
+              "score_sum": 0,
+              "worlds": 300
+            },
+            "AB": {
+              "IR": 0.0,
+              "IR_selector_SE": 0.0,
+              "Overlap": 0.0,
+              "Overlap_selector_SE": 0.0,
+              "additional_infections_per_seed": 0.0,
+              "additional_infections_selector_SE": 0.0,
+              "excess_IR": 0.0,
+              "excess_IR_selector_SE": 0.0,
+              "oracle_sum": 19288,
+              "overlap_count_square_sum": 0,
+              "overlap_count_sum": 0,
+              "samples": 4,
+              "score_square_sum": 0,
+              "score_sum": 0,
+              "worlds": 600
+            },
+            "B": {
+              "IR": 0.0,
+              "IR_selector_SE": 0.0,
+              "Overlap": 0.0,
+              "Overlap_selector_SE": 0.0,
+              "additional_infections_per_seed": 0.0,
+              "additional_infections_selector_SE": 0.0,
+              "excess_IR": 0.0,
+              "excess_IR_selector_SE": 0.0,
+              "oracle_sum": 9622,
+              "overlap_count_square_sum": 0,
+              "overlap_count_sum": 0,
+              "samples": 4,
+              "score_square_sum": 0,
+              "score_sum": 0,
+              "worlds": 300
+            }
+          },
+          "paired_draws": 4,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "1",
+            "graph": "Synthetic-Mixed",
+            "index": 4,
+            "methods": [
+              "HD-JOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-JOINT": {
+              "A": {
+                "IR": 0.8071340480030358,
+                "IR_selector_SE": 0.052218205387362555,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.453333333333333,
+                "additional_infections_selector_SE": 0.611591225542432,
+                "excess_IR": 0.7891297583238254,
+                "excess_IR_selector_SE": 0.057092843376017915,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 293179962,
+                "score_sum": 34032,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8420261302364164,
+                "IR_selector_SE": 0.04196926808046136,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.022777777777778,
+                "additional_infections_selector_SE": 0.4497240237421882,
+                "excess_IR": 0.8257662397072278,
+                "excess_IR_selector_SE": 0.04628906923238442,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 1062943870,
+                "score_sum": 64964,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8036790688006652,
+                "IR_selector_SE": 0.03318442502951112,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 7.592222222222222,
+                "additional_infections_selector_SE": 0.35477837514884,
+                "excess_IR": 0.7834212336620041,
+                "excess_IR_selector_SE": 0.03660863765580784,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 240420590,
+                "score_sum": 30932,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "1",
+            "graph": "Synthetic-Mixed",
+            "index": 5,
+            "methods": [
+              "HD-FASTJOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-FASTJOINT": {
+              "A": {
+                "IR": 0.7733848780950574,
+                "IR_selector_SE": 0.02627101656084496,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.058055555555555,
+                "additional_infections_selector_SE": 0.3076919839642963,
+                "excess_IR": 0.7522300591224976,
+                "excess_IR_selector_SE": 0.028723450427120288,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 266756955,
+                "score_sum": 32609,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8215211530485276,
+                "IR_selector_SE": 0.01872221756874704,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 7.803055555555556,
+                "additional_infections_selector_SE": 0.20061896248110717,
+                "excess_IR": 0.8031507319304666,
+                "excess_IR_selector_SE": 0.020649252771385688,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 1005884322,
+                "score_sum": 63382,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.7995479110372063,
+                "IR_selector_SE": 0.018676424941204323,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 7.548055555555556,
+                "additional_infections_selector_SE": 0.1996717342047422,
+                "excess_IR": 0.7788637927080945,
+                "excess_IR_selector_SE": 0.02060359559553634,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 237131907,
+                "score_sum": 30773,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 14144,
+          "internal_selector_outputs": 8,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "2",
+            "graph": "Synthetic-Mixed",
+            "index": 6,
+            "methods": [
+              "OCC",
+              "MF"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "MF": {
+              "A": {
+                "IR": 0.7995446352338488,
+                "IR_selector_SE": 0.03637823253022737,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.364444444444445,
+                "additional_infections_selector_SE": 0.4260699434456964,
+                "excess_IR": 0.7808318639145317,
+                "excess_IR_selector_SE": 0.03977418826896865,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 285889262,
+                "score_sum": 33712,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8268612608875985,
+                "IR_selector_SE": 0.03790122437053725,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 7.860277777777778,
+                "additional_infections_selector_SE": 0.406132675366068,
+                "excess_IR": 0.8090404849039341,
+                "excess_IR_selector_SE": 0.041802311050944785,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 1023831622,
+                "score_sum": 63794,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.7815942631469549,
+                "IR_selector_SE": 0.038813699399633805,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 7.356111111111111,
+                "additional_infections_selector_SE": 0.41496157291475166,
+                "excess_IR": 0.7590575556065122,
+                "excess_IR_selector_SE": 0.0428187818875575,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 227905398,
+                "score_sum": 30082,
+                "worlds": 300
+              }
+            },
+            "OCC": {
+              "A": {
+                "IR": 0.7892040603358316,
+                "IR_selector_SE": 0.03497184896178674,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.243333333333334,
+                "additional_infections_selector_SE": 0.4095980665624378,
+                "excess_IR": 0.7695259827818691,
+                "excess_IR_selector_SE": 0.038236516949091796,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 278453774,
+                "score_sum": 33276,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8190714433844878,
+                "IR_selector_SE": 0.031589415193954404,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 7.776805555555556,
+                "additional_infections_selector_SE": 0.3384981334783292,
+                "excess_IR": 0.800448879231473,
+                "excess_IR_selector_SE": 0.03484084173496069,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 1002793721,
+                "score_sum": 63193,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.7773072126377053,
+                "IR_selector_SE": 0.030362640493561556,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 7.310277777777777,
+                "additional_infections_selector_SE": 0.3246103631433881,
+                "excess_IR": 0.7543281357486815,
+                "excess_IR_selector_SE": 0.033495680672901776,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 224780937,
+                "score_sum": 29917,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": {
+            "A": {
+              "IR": -0.010340574898017266,
+              "IR_selector_SE": 0.006639267820732577,
+              "Overlap": 0.0,
+              "Overlap_selector_SE": 0.0,
+              "additional_infections_per_seed": -0.12111111111111111,
+              "additional_infections_selector_SE": 0.07776058010926899,
+              "excess_IR": -0.011305881132662586,
+              "excess_IR_selector_SE": 0.007259052183211503,
+              "oracle_sum": 10541,
+              "overlap_count_square_sum": 0,
+              "overlap_count_sum": 0,
+              "samples": 4,
+              "score_square_sum": 106298,
+              "score_sum": -436,
+              "worlds": 300
+            },
+            "AB": {
+              "IR": -0.007789817503110742,
+              "IR_selector_SE": 0.00869356240096359,
+              "Overlap": 0.0,
+              "Overlap_selector_SE": 0.0,
+              "additional_infections_per_seed": -0.08347222222222223,
+              "additional_infections_selector_SE": 0.0931563508832143,
+              "excess_IR": -0.008591605672461117,
+              "excess_IR_selector_SE": 0.009588370973798362,
+              "oracle_sum": 19288,
+              "overlap_count_square_sum": 0,
+              "overlap_count_sum": 0,
+              "samples": 4,
+              "score_square_sum": 427705,
+              "score_sum": -601,
+              "worlds": 600
+            },
+            "B": {
+              "IR": -0.004287050509249636,
+              "IR_selector_SE": 0.011989776815597958,
+              "Overlap": -0.08333333333333333,
+              "Overlap_selector_SE": 0.08333333333333333,
+              "additional_infections_per_seed": -0.04583333333333333,
+              "additional_infections_selector_SE": 0.1281840361329817,
+              "excess_IR": -0.004729419857830773,
+              "excess_IR_selector_SE": 0.013226970020601187,
+              "oracle_sum": 9622,
+              "overlap_count_square_sum": 1,
+              "overlap_count_sum": -1,
+              "samples": 4,
+              "score_square_sum": 166517,
+              "score_sum": -165,
+              "worlds": 300
+            }
+          },
+          "paired_draws": 4,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "2",
+            "graph": "Synthetic-Mixed",
+            "index": 7,
+            "methods": [
+              "HD-JOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-JOINT": {
+              "A": {
+                "IR": 0.8148183284318375,
+                "IR_selector_SE": 0.03648435545233524,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 8.543333333333333,
+                "additional_infections_selector_SE": 0.4273128786922953,
+                "excess_IR": 0.7975313764132351,
+                "excess_IR_selector_SE": 0.039890217905099654,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 296858520,
+                "score_sum": 34356,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8555189755288262,
+                "IR_selector_SE": 0.03197441080160233,
+                "Overlap": 0.25,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 8.167361111111111,
+                "additional_infections_selector_SE": 0.3426235753007254,
+                "excess_IR": 0.8406478728270814,
+                "excess_IR_selector_SE": 0.035265464063432395,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 3,
+                "overlap_count_sum": 3,
+                "samples": 4,
+                "score_square_sum": 1093729165,
+                "score_sum": 66005,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8223082519226772,
+                "IR_selector_SE": 0.025894203595164735,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 7.791388888888889,
+                "additional_infections_selector_SE": 0.276837807769639,
+                "excess_IR": 0.8039727126805778,
+                "excess_IR_selector_SE": 0.028566157646488774,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 251159733,
+                "score_sum": 31649,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "2",
+            "graph": "Synthetic-Mixed",
+            "index": 8,
+            "methods": [
+              "HD-FASTJOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-FASTJOINT": {
+              "A": {
+                "IR": 0.8005407456598046,
+                "IR_selector_SE": 0.037362133596982636,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 8.376111111111111,
+                "additional_infections_selector_SE": 0.4375936113842155,
+                "excess_IR": 0.7819209625557515,
+                "excess_IR_selector_SE": 0.04084993779128658,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 286694394,
+                "score_sum": 33754,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8425575487349647,
+                "IR_selector_SE": 0.03219492051379418,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 8.028472222222222,
+                "additional_infections_selector_SE": 0.3449864593722568,
+                "excess_IR": 0.8263523559011894,
+                "excess_IR_selector_SE": 0.03550867033794958,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 1061039835,
+                "score_sum": 65005,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8119673664518811,
+                "IR_selector_SE": 0.028342528171269955,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 7.680833333333333,
+                "additional_infections_selector_SE": 0.3030131178488439,
+                "excess_IR": 0.7925647787204769,
+                "excess_IR_selector_SE": 0.031267118328819024,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 245048711,
+                "score_sum": 31251,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 14064,
+          "internal_selector_outputs": 8,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "4",
+            "graph": "Synthetic-Mixed",
+            "index": 9,
+            "methods": [
+              "OCC",
+              "MF"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "MF": {
+              "A": {
+                "IR": 0.8487097998292382,
+                "IR_selector_SE": 0.026831043419214905,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 8.940277777777778,
+                "additional_infections_selector_SE": 0.3142511429799381,
+                "excess_IR": 0.834586661134737,
+                "excess_IR_selector_SE": 0.029335756527532862,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 321101443,
+                "score_sum": 35785,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.889788987971796,
+                "IR_selector_SE": 0.016390725683975503,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 8.534583333333334,
+                "additional_infections_selector_SE": 0.17563573166251084,
+                "excess_IR": 0.87844521957914,
+                "excess_IR_selector_SE": 0.018077785738364566,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 1179370667,
+                "score_sum": 68649,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8538765329453336,
+                "IR_selector_SE": 0.019184498704625692,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 8.12888888888889,
+                "additional_infections_selector_SE": 0.20510360726212046,
+                "excess_IR": 0.8387984407246044,
+                "excess_IR_selector_SE": 0.021164096140324284,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 270419520,
+                "score_sum": 32864,
+                "worlds": 300
+              }
+            },
+            "OCC": {
+              "A": {
+                "IR": 0.8387012617398729,
+                "IR_selector_SE": 0.02094744286924587,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 8.823055555555555,
+                "additional_infections_selector_SE": 0.24534110587191188,
+                "excess_IR": 0.8236438128824811,
+                "excess_IR_selector_SE": 0.022902914146325143,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 313220511,
+                "score_sum": 35363,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8792772708419743,
+                "IR_selector_SE": 0.020019756221035558,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 8.421944444444444,
+                "additional_infections_selector_SE": 0.21452280999518547,
+                "excess_IR": 0.8668515553522416,
+                "excess_IR_selector_SE": 0.02208034412118789,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 1152287820,
+                "score_sum": 67838,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8437694865932238,
+                "IR_selector_SE": 0.022855109833338515,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 8.020833333333334,
+                "additional_infections_selector_SE": 0.24434651868487023,
+                "excess_IR": 0.8276484751203852,
+                "excess_IR_selector_SE": 0.025213467876219125,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 264236741,
+                "score_sum": 32475,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": {
+            "A": {
+              "IR": -0.010008538089365335,
+              "IR_selector_SE": 0.008605678569334628,
+              "Overlap": 0.0,
+              "Overlap_selector_SE": 0.0,
+              "additional_infections_per_seed": -0.11722222222222223,
+              "additional_infections_selector_SE": 0.10079161977706257,
+              "excess_IR": -0.01094284825225599,
+              "excess_IR_selector_SE": 0.009409029955332052,
+              "oracle_sum": 10541,
+              "overlap_count_square_sum": 0,
+              "overlap_count_sum": 0,
+              "samples": 4,
+              "score_square_sum": 143266,
+              "score_sum": -422,
+              "worlds": 300
+            },
+            "AB": {
+              "IR": -0.01051171712982165,
+              "IR_selector_SE": 0.00465849258389144,
+              "Overlap": 0.0,
+              "Overlap_selector_SE": 0.0,
+              "additional_infections_per_seed": -0.11263888888888889,
+              "additional_infections_selector_SE": 0.04991833608783228,
+              "excess_IR": -0.011593664226898445,
+              "excess_IR_selector_SE": 0.005137980612883011,
+              "oracle_sum": 19288,
+              "overlap_count_square_sum": 0,
+              "overlap_count_sum": 0,
+              "samples": 4,
+              "score_square_sum": 261313,
+              "score_sum": -811,
+              "worlds": 600
+            },
+            "B": {
+              "IR": -0.010107046352109749,
+              "IR_selector_SE": 0.011926851650322947,
+              "Overlap": -0.08333333333333333,
+              "Overlap_selector_SE": 0.08333333333333333,
+              "additional_infections_per_seed": -0.10805555555555556,
+              "additional_infections_selector_SE": 0.12751129619934154,
+              "excess_IR": -0.011149965604219216,
+              "excess_IR_selector_SE": 0.013157551774754346,
+              "oracle_sum": 9622,
+              "overlap_count_square_sum": 1,
+              "overlap_count_sum": -1,
+              "samples": 4,
+              "score_square_sum": 195869,
+              "score_sum": -389,
+              "worlds": 300
+            }
+          },
+          "paired_draws": 4,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "4",
+            "graph": "Synthetic-Mixed",
+            "index": 10,
+            "methods": [
+              "HD-JOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-JOINT": {
+              "A": {
+                "IR": 0.8228109287543877,
+                "IR_selector_SE": 0.013010156454344751,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.636944444444444,
+                "additional_infections_selector_SE": 0.15237784353916448,
+                "excess_IR": 0.8062700964630225,
+                "excess_IR_selector_SE": 0.014224671630043359,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 301126751,
+                "score_sum": 34693,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8869245126503525,
+                "IR_selector_SE": 0.016820689645018223,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.50388888888889,
+                "additional_infections_selector_SE": 0.18024303437395084,
+                "excess_IR": 0.8752859103385179,
+                "excess_IR_selector_SE": 0.018552004910402074,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 1171860912,
+                "score_sum": 68428,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.876506963209312,
+                "IR_selector_SE": 0.021089435975938778,
+                "Overlap": 0.3333333333333333,
+                "Overlap_selector_SE": 0.13608276348795434,
+                "additional_infections_per_seed": 8.370833333333334,
+                "additional_infections_selector_SE": 0.22546950328942547,
+                "excess_IR": 0.8637640449438202,
+                "excess_IR_selector_SE": 0.02326559882601272,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 6,
+                "overlap_count_sum": 4,
+                "samples": 4,
+                "score_square_sum": 285006687,
+                "score_sum": 33735,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "4",
+            "graph": "Synthetic-Mixed",
+            "index": 11,
+            "methods": [
+              "HD-FASTJOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-FASTJOINT": {
+              "A": {
+                "IR": 0.8168579831135566,
+                "IR_selector_SE": 0.020793860652543808,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.567222222222222,
+                "additional_infections_selector_SE": 0.2435423168205159,
+                "excess_IR": 0.7997614355357328,
+                "excess_IR_selector_SE": 0.02273499482817802,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 297139362,
+                "score_sum": 34442,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8561800082953132,
+                "IR_selector_SE": 0.02265074014818922,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.174444444444445,
+                "additional_infections_selector_SE": 0.2427152644323743,
+                "excess_IR": 0.841376944190302,
+                "excess_IR_selector_SE": 0.024982129230230656,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 1093139232,
+                "score_sum": 66056,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8213988775722303,
+                "IR_selector_SE": 0.023783679517529285,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 7.781666666666666,
+                "additional_infections_selector_SE": 0.25427396035296307,
+                "excess_IR": 0.8029695024077047,
+                "excess_IR_selector_SE": 0.026237854198310796,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 250489698,
+                "score_sum": 31614,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 14144,
+          "internal_selector_outputs": 8,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "8",
+            "graph": "Synthetic-Mixed",
+            "index": 12,
+            "methods": [
+              "OCC",
+              "MF"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "MF": {
+              "A": {
+                "IR": 0.8503937007874016,
+                "IR_selector_SE": 0.015537167991905347,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.96,
+                "additional_infections_selector_SE": 0.18197476422519362,
+                "excess_IR": 0.8364277564567991,
+                "excess_IR_selector_SE": 0.01698758301033858,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 321735060,
+                "score_sum": 35856,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.884539610120282,
+                "IR_selector_SE": 0.015136179362418014,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.478333333333333,
+                "additional_infections_selector_SE": 0.1621925708568437,
+                "excess_IR": 0.8726555352241537,
+                "excess_IR_selector_SE": 0.016694111821953263,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 1165333678,
+                "score_sum": 68244,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8415090417792559,
+                "IR_selector_SE": 0.013736199764132404,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 7.996666666666667,
+                "additional_infections_selector_SE": 0.14685523792275776,
+                "excess_IR": 0.825154781013529,
+                "excess_IR_selector_SE": 0.015153601711818619,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 262455262,
+                "score_sum": 32388,
+                "worlds": 300
+              }
+            },
+            "OCC": {
+              "A": {
+                "IR": 0.898088416658761,
+                "IR_selector_SE": 0.022338711061171596,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 9.518611111111111,
+                "additional_infections_selector_SE": 0.26163594810645535,
+                "excess_IR": 0.8885748366352039,
+                "excess_IR_selector_SE": 0.024424059049456468,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 359142789,
+                "score_sum": 37867,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.9321858150145168,
+                "IR_selector_SE": 0.016901064383577042,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 8.988888888888889,
+                "additional_infections_selector_SE": 0.18110429435024109,
+                "excess_IR": 0.9252058554437328,
+                "excess_IR_selector_SE": 0.018640652437696362,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 1294396816,
+                "score_sum": 71920,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8847692787362295,
+                "IR_selector_SE": 0.021197565643735906,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 8.459166666666667,
+                "additional_infections_selector_SE": 0.2266255295822521,
+                "excess_IR": 0.8728789268516395,
+                "excess_IR_selector_SE": 0.023384886106859307,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 290400913,
+                "score_sum": 34053,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": {
+            "A": {
+              "IR": 0.047694715871359455,
+              "IR_selector_SE": 0.008749827472076002,
+              "Overlap": 0.16666666666666666,
+              "Overlap_selector_SE": 0.09622504486493762,
+              "additional_infections_per_seed": 0.5586111111111111,
+              "additional_infections_selector_SE": 0.10247992375905902,
+              "excess_IR": 0.05214708017840473,
+              "excess_IR_selector_SE": 0.009566635347282764,
+              "oracle_sum": 10541,
+              "overlap_count_square_sum": 2,
+              "overlap_count_sum": 2,
+              "samples": 4,
+              "score_square_sum": 1113111,
+              "score_sum": 2011,
+              "worlds": 300
+            },
+            "AB": {
+              "IR": 0.04764620489423476,
+              "IR_selector_SE": 0.006349811673117291,
+              "Overlap": 0.16666666666666666,
+              "Overlap_selector_SE": 0.09622504486493762,
+              "additional_infections_per_seed": 0.5105555555555555,
+              "additional_infections_selector_SE": 0.0680417597506035,
+              "excess_IR": 0.05255032021957914,
+              "excess_IR_selector_SE": 0.007003383322912072,
+              "oracle_sum": 19288,
+              "overlap_count_square_sum": 2,
+              "overlap_count_sum": 2,
+              "samples": 4,
+              "score_square_sum": 3558246,
+              "score_sum": 3676,
+              "worlds": 600
+            },
+            "B": {
+              "IR": 0.043260236956973605,
+              "IR_selector_SE": 0.017313916567398308,
+              "Overlap": 0.0,
+              "Overlap_selector_SE": 0.0,
+              "additional_infections_per_seed": 0.4625,
+              "additional_infections_selector_SE": 0.1851050057905628,
+              "excess_IR": 0.04772414583811053,
+              "excess_IR_selector_SE": 0.019100493603704027,
+              "oracle_sum": 9622,
+              "overlap_count_square_sum": 0,
+              "overlap_count_sum": 0,
+              "samples": 4,
+              "score_square_sum": 1026101,
+              "score_sum": 1665,
+              "worlds": 300
+            }
+          },
+          "paired_draws": 4,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "8",
+            "graph": "Synthetic-Mixed",
+            "index": 13,
+            "methods": [
+              "HD-JOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-JOINT": {
+              "A": {
+                "IR": 0.8134190304525187,
+                "IR_selector_SE": 0.026060457916649148,
+                "Overlap": 0.16666666666666666,
+                "Overlap_selector_SE": 0.09622504486493762,
+                "additional_infections_per_seed": 8.526944444444444,
+                "additional_infections_selector_SE": 0.3052258743326652,
+                "excess_IR": 0.7960014521315216,
+                "excess_IR_selector_SE": 0.028493235857213844,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 2,
+                "overlap_count_sum": 2,
+                "samples": 4,
+                "score_square_sum": 294976595,
+                "score_sum": 34297,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.82877955205309,
+                "IR_selector_SE": 0.036570807532399975,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 7.880833333333333,
+                "additional_infections_selector_SE": 0.3918765198249615,
+                "excess_IR": 0.8111562214089661,
+                "excess_IR_selector_SE": 0.04033495743852532,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 1028115534,
+                "score_sum": 63942,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.770240074828518,
+                "IR_selector_SE": 0.04523579371334688,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 7.2347222222222225,
+                "additional_infections_selector_SE": 0.4836208967886929,
+                "excess_IR": 0.7465317587709241,
+                "excess_IR_selector_SE": 0.04990355504584082,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 221979909,
+                "score_sum": 29645,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        },
+        {
+          "fair_word_bits": 544,
+          "internal_selector_outputs": 4,
+          "job": {
+            "B0": 55,
+            "K": 3,
+            "draws_per_method": 4,
+            "edges": 68,
+            "epsilon": "8",
+            "graph": "Synthetic-Mixed",
+            "index": 14,
+            "methods": [
+              "HD-FASTJOINT"
+            ],
+            "n": 64
+          },
+          "metrics": {
+            "HD-FASTJOINT": {
+              "A": {
+                "IR": 0.7942794801252253,
+                "IR_selector_SE": 0.006339060044261576,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 8.302777777777777,
+                "additional_infections_selector_SE": 0.07424447991840141,
+                "excess_IR": 0.7750751996680842,
+                "excess_IR_selector_SE": 0.006930819616902942,
+                "oracle_sum": 10541,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 280448604,
+                "score_sum": 33490,
+                "worlds": 300
+              },
+              "AB": {
+                "IR": 0.8337697013687266,
+                "IR_selector_SE": 0.007283856738721219,
+                "Overlap": 0.08333333333333333,
+                "Overlap_selector_SE": 0.08333333333333333,
+                "additional_infections_per_seed": 7.9343055555555555,
+                "additional_infections_selector_SE": 0.07805057154247493,
+                "excess_IR": 0.8166599954254345,
+                "excess_IR_selector_SE": 0.008033567519239185,
+                "oracle_sum": 19288,
+                "overlap_count_square_sum": 1,
+                "overlap_count_sum": 1,
+                "samples": 4,
+                "score_square_sum": 1034727585,
+                "score_sum": 64327,
+                "worlds": 600
+              },
+              "B": {
+                "IR": 0.8012107669923093,
+                "IR_selector_SE": 0.012063868987813713,
+                "Overlap": 0.0,
+                "Overlap_selector_SE": 0.0,
+                "additional_infections_per_seed": 7.565833333333333,
+                "additional_infections_selector_SE": 0.12897616377860394,
+                "excess_IR": 0.7806982343499197,
+                "excess_IR_selector_SE": 0.013308707567157022,
+                "oracle_sum": 9622,
+                "overlap_count_square_sum": 0,
+                "overlap_count_sum": 0,
+                "samples": 4,
+                "score_square_sum": 237891833,
+                "score_sum": 30837,
+                "worlds": 300
+              }
+            }
+          },
+          "paired_OCC_minus_MF": null,
+          "paired_draws": 0,
+          "production_draws": 0,
+          "public_release_authorized": false,
+          "uniform_reference": {
+            "A": {
+              "IR": 0.7872740963855421,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 8.220729166666667,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7674158541645058
+            },
+            "AB": {
+              "IR": 0.829277756895479,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.886171875,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.8117057053408051
+            },
+            "B": {
+              "IR": 0.7998808070047807,
+              "Overlap": 0.046875,
+              "additional_infections_per_seed": 7.5516145833333335,
+              "evidence": "ideal uniform analytic expectation conditional on reference",
+              "excess_IR": 0.7792310393258427
+            }
+          },
+          "worlds_generated": 0
+        }
+      ],
+      "map_sha256": "16781fa12b6d40a9de2a939ef5b6f80fee828dc97e38ffe2d49dcb13cfe57b6d",
+      "n": 64,
+      "profile": "A162",
+      "raw_records": 71,
+      "raw_sha256": "bcf2c20fda30aa5d0a487de85885b8aa80ec0bd56a492c5ac26d50fc001033f1",
+      "reference_sha256": "8ac041db92be748dc3761c7bc250bc10990e1232c25ee58026b649574c5cd590",
+      "reference_total": {
+        "A": 177038,
+        "AB": 341229,
+        "B": 164191
+      }
+    }
+  ],
+  "production_draws": 0,
+  "public_release_authorized": false,
+  "real_graphs": 0,
+  "real_worlds": 0,
+  "status": "SYNTHETIC_INTEGRATION_PASS",
+  "synthetic_paired_draws": 20,
+  "synthetic_selector_outputs": 140,
+  "synthetic_worlds": 1200
+}

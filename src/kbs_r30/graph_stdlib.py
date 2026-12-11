@@ -1,0 +1,60 @@
+from dataclasses import dataclass
+import hashlib
+
+class GateError(ValueError): pass
+
+
+def need(ok, why):
+    if not ok: raise GateError(why)
+
+
+def sha(b): return hashlib.sha256(b).hexdigest()
+
+
+def edge_rows(b,style):
+    need(style in ('comma','space'),'unknown source syntax')
+    try:
+        rows=[]
+        for line in b.decode('utf-8').splitlines():
+            if not line.strip():continue
+            x=line.split(',') if style=='comma' else line.split()
+            rows.append(tuple(map(int,x)))
+        return rows
+    except (UnicodeError,ValueError) as exc:raise GateError('invalid edge text') from exc
+
+
+@dataclass(frozen=True)
+class Graph:
+    ids: tuple
+    original_edges: tuple
+    edges: tuple
+    raw_records: int
+    B0: int
+
+
+def main_graph(raw,n,B0,expected_records,expected_edges):
+    need(type(n) is int and type(B0) is int and 2<=B0<=n,'invalid public domain')
+    need(len(raw)==expected_records,'raw record count')
+    distinct={tuple(sorted(set(e))) for e in raw}
+    es=tuple(sorted(e for e in distinct if 2<=len(e)<=B0))
+    # Match A154/A162 historical preprocessing. A cap filters the source,
+    # never changes dynamically according to private observed maximum.
+    ids=tuple(sorted({v for e in es for v in e})); mp={v:i for i,v in enumerate(ids)}
+    E=tuple(tuple(mp[v] for v in e) for e in es)
+    need(len(ids)==n and len(E)==expected_edges,'canonical counts')
+    return Graph(ids,es,E,len(raw),B0)
+
+
+def encode_edges(es,lf):return ('\n'.join(' '.join(map(str,e)) for e in es)+ ('\n' if lf else '')).encode()
+
+
+def encode_map(ids,lf):return ('\n'.join(f'{v}->{i}' for i,v in enumerate(ids))+ ('\n' if lf else '')).encode()
+
+
+def graph_hashes(g,profile):
+    need(profile in ('A154','A162'),'unknown canonical profile')
+    lf=profile=='A154'
+    # IMPORTANT: mixed archive hash refers to ORIGINAL IDs without terminal LF,
+    # whereas A154 reference hashes use ZERO-BASED edges with LF.
+    return sha(encode_edges(g.edges if lf else g.original_edges,lf)),sha(encode_map(g.ids,lf))
+
