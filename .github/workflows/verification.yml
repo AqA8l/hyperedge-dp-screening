@@ -14,3 +14,4 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python -m pip check
       - run: python -B scripts/verify.py
+      - run: python -B scripts/verify_c17.py

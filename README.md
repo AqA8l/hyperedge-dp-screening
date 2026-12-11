@@ -2,8 +2,10 @@
 
 This R30/C16 research companion implements finite-word PM, OCC, MF, HD-JOINT
 and HD-FASTJOINT, the public integer parameter checks, and the recovery-first
-single-seed Node-SIR-v2 evaluator. See the [coverage matrix](docs/coverage.md)
-before using the package to interpret a manuscript result.
+single-seed Node-SIR-v2 evaluator. C17 adds hash-pinned graph conversion,
+registered cutoff arithmetic auditing, and HDF/EHDF reference scores. See the
+[R30 crosswalk and usage](docs/c17_reproduction.md) before interpreting a
+manuscript result. The C16 coverage matrix records historical baseline scope.
 
 ## Install and verify
 
@@ -14,6 +16,7 @@ outside the checkout, activate it, and run:
 python -m pip install -r requirements.txt
 python -m pip check
 python -B scripts/verify.py
+python -B scripts/verify_c17.py
 ```
 
 Run without `-O`. The checks replay 1,911 R30 artificial assertions and 90 public

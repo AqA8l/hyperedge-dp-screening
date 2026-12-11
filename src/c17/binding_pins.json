@@ -1,0 +1,144 @@
+{
+  "historical": {
+    "Algebra": {
+      "alternatives": {
+        "members": [
+          {
+            "sha256": "4c4f0d204741723f6dae4627a2a0b04fcbbb36dac73f4caa8425173de7ab549d"
+          }
+        ]
+      },
+      "binding": {
+        "B0": "128",
+        "canonical_sha": "069351483d2106c865fcd1f5dbd9ff76f6e7137b0f60d6318e28d66c231c8380",
+        "edges": "980",
+        "map_sha": "f5a26f9877493acd0ee7aad0b6f53eba4b86e667167d7110b66d931e32a19c5f",
+        "n": "423"
+      },
+      "dataset": "Algebra",
+      "profile": "A162",
+      "raw_records": 1268
+    },
+    "Enron": {
+      "alternatives": {
+        "members": [
+          {
+            "sha256": "a1411e6310ebd197884ef2b7fdd11013dc18746f6ce71b5b26fe8e09fe5ed032"
+          },
+          {
+            "sha256": "3024b89401b4e09dd9b1961b411ce048bda30304f3da1bd1457a95081c154827"
+          }
+        ]
+      },
+      "binding": {
+        "B0": "25",
+        "canonical_sha": "b4a22f0bc44b21db05d582e9f268abeca9919a4e5cfa37146e7a2a146292b084",
+        "edges": "1457",
+        "map_sha": "f62ba5a68c34fabb2556a335511872fdc4253c68caf440d8406672128dace087",
+        "n": "143"
+      },
+      "dataset": "Enron",
+      "profile": "A154",
+      "raw_records": 10883
+    },
+    "Geometry": {
+      "alternatives": {
+        "members": [
+          {
+            "sha256": "70c3f89084fbeab0fe8499f530afb3fcc02b10d3b5de402c957d019225220cd4"
+          }
+        ]
+      },
+      "binding": {
+        "B0": "256",
+        "canonical_sha": "337fec1ea6c1d716b862b6c0ed995015b81537c9496625b422453be3f7a63d73",
+        "edges": "888",
+        "map_sha": "e734fad0a09b91073fe557405ae2c0b4afa323aecf82b4bd185925e3cc10da62",
+        "n": "580"
+      },
+      "dataset": "Geometry",
+      "profile": "A162",
+      "raw_records": 1193
+    },
+    "High": {
+      "alternatives": {
+        "members": [
+          {
+            "sha256": "487d6f265f69706fd926cfbcfaea9eebafab8abc35e4fac574a72544118563b6"
+          }
+        ]
+      },
+      "binding": {
+        "B0": "5",
+        "canonical_sha": "5a8c47eafd95f07887538cdf6f0b911fe538d7bf317b08455849563158ae224d",
+        "edges": "7818",
+        "map_sha": "6b79538fa5f55de7e7100b360dcc474513e3f365f6473ff9b6e29eeaac2b0f33",
+        "n": "327"
+      },
+      "dataset": "High",
+      "profile": "A154",
+      "raw_records": 7818
+    },
+    "Music": {
+      "alternatives": {
+        "members": [
+          {
+            "sha256": "de632dd62cadaadc8ab5c5e9c1e92b911bc419deffd85b8c4a4b4838d781416c"
+          }
+        ]
+      },
+      "binding": {
+        "B0": "128",
+        "canonical_sha": "fb43f3e4b2bac1b6e12e13035bbc9b6bf92072d8311856f2f6afddbe371a1506",
+        "edges": "686",
+        "map_sha": "511441fc85ad98e572fd4b336acb34a0a025897f7d6b51178434c09aaf4b0b0a",
+        "n": "1106"
+      },
+      "dataset": "Music",
+      "profile": "A162",
+      "raw_records": 694
+    },
+    "Primary": {
+      "alternatives": {
+        "members": [
+          {
+            "sha256": "b3aa6d27740665bcbd2b7c26ce82878be26a46e58b130112c22e37657eb22bae"
+          }
+        ]
+      },
+      "binding": {
+        "B0": "5",
+        "canonical_sha": "2af97e6fc46039fa8edc6923fa67f1ce625b082555602c48a6a97b3d7310b743",
+        "edges": "12704",
+        "map_sha": "7a4b6e898509e90a9ef47d217f3edbb0072c85e30a068b7280e60778d88d0e98",
+        "n": "242"
+      },
+      "dataset": "Primary",
+      "profile": "A154",
+      "raw_records": 12704
+    },
+    "Senate": {
+      "alternatives": {
+        "members": [
+          {
+            "sha256": "c08533acc3b04fa6fe6f877b1b1caa62da84bc33d509570d62949a700ed00a79"
+          }
+        ]
+      },
+      "binding": {
+        "B0": "128",
+        "canonical_sha": "bbceb1d4df8ae29c017a5cefea360d0f51a10ea94ab648d815f9a8089bc40056",
+        "edges": "21721",
+        "map_sha": "5678a47c40d23110b051d1e72310d0101a1324b44667bd0fccac15eb005d5a77",
+        "n": "294"
+      },
+      "dataset": "Senate",
+      "profile": "A162",
+      "raw_records": 21721
+    }
+  },
+  "reference_digests": {
+    "congress-bills-full.tar.gz": "b0875cff48757af929949d4f41ef8958caf004e32dc8c60b934e8f9e458a7b03",
+    "phs-email-W3C.zip": "9292b580a07b384fb9604607aa9777af314391d36078596f146f1b8b92e67484"
+  }
+}
