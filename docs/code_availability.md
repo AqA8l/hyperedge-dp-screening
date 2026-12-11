@@ -1,5 +1,8 @@
 # Draft code availability language
 
+**Historical C16 draft.** The [C18 candidate wording](c18_availability.md)
+reflects pending publication and reviewer access.
+
 ## Main manuscript, Section 9.3
 
 The R30 source-code companion is maintained in the private GitHub repository

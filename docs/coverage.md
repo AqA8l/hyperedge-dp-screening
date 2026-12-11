@@ -1,5 +1,8 @@
 # R30 paper-to-code and evidence matrix
 
+**Historical C16 snapshot.** For the current scope, use the
+[R30 manuscript crosswalk and C18 usage](c17_reproduction.md).
+
 The exact R30 manuscript DOCX and supplement PDF were unavailable in the supplied
 directory and adjacent locations. Rows below use the requested R30 experiment
 names and the verified R30 code handoff. Section/table cross-references other

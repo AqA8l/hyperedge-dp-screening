@@ -15,3 +15,4 @@ jobs:
       - run: python -m pip check
       - run: python -B scripts/verify.py
       - run: python -B scripts/verify_c17.py
+      - run: python -B tests/c18_structural.py

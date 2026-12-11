@@ -1,10 +1,11 @@
-# R30/C17 reproducibility coverage
+# R30/C18 reproducibility coverage
 
 The immutable R30 kernels remain in `src/kbs_r30`. This revision adds
 code-only adaptations of hash-pinned binding, cutoff arithmetic and structural
 score helpers. Run `python -B scripts/verify.py` and
 `python -B scripts/verify_c17.py` after installing requirements.
-All CI jobs use artificial data or public parameters.
+Also run `python -B tests/c18_structural.py`. All CI jobs use artificial data
+or public parameters.
 
 ## Input binding
 
@@ -45,11 +46,32 @@ fixed-reference registered results. The paired R11 implementation is available
 as an in-memory research API without cache loaders or production entropy.
 Tests use deterministic artificial inputs.
 
+The authors report that a separate internal check reproduced all 80
+registered R11 intervals from the accepted R21 aggregates. Those aggregates
+are not distributed. The available CI exercises artificial fixtures.
+
 ## Scores and partial protocols
 
 `src/c17/hdf.py` implements fixed HDF/EHDF v1 scores (orders 1 and 2,
 radius divisor 1). It is a nonprivate scoring helper. Tests compare bitset
 distances with independent Floyd distances and scores with a separate formula.
+
+After applying the input binding above, evaluate HDF/EHDF without drawing
+selections or generating worlds:
+
+```sh
+python -B scripts/evaluate_structural.py --graph ABSOLUTE_INDEXED_GRAPH \
+  --reference ABSOLUTE_LOCAL_REFERENCE_JSON --n N --k K --cap B0
+```
+
+The reference must contain integer vectors `A`, `B`, and pooled `AB` in the
+bound canonical order, using the existing 300/300/600-world count convention.
+Use an independently authorized reference whose roster ordering you have
+verified. Score ties use increasing vertex index. Only aggregate IR,
+Overlap, Excess IR and additional infections per seed are printed. This is
+nonprivate descriptive evaluation and supplies no matched-selector contrasts
+or statistical intervals. The distance matrices require quadratic space in
+the number of vertices; use only where local memory permits.
 
 `src/c17/ct_reference.py` and `src/c17/fresh_world_arithmetic.py` expose
 original CT and A161 pure computations for local review. The artificial tests
@@ -71,6 +93,6 @@ historical experiment launcher is bundled.
 | §7.6, Table 7, Fig. 6; S19/Tables S28–S32 | W3C/CongressFull bindings and independent evaluation substrate only. Original fixed-reference 60-task run is not replayed. Selector MC SEs retain their conditional scope. |
 | §7.7; S20/Tables S37–S38 | R11 paired implementation and R19 aggregate interval audit. 1,024-triple artificial smoke case and full 80-interval artificial arithmetic verification. No actual cache array or historical aggregate used. |
 | §8, Table 8, Fig. 7; S5/Table S8; S16/Tables S24–S27 and Fig. S6; S19/Tables S33–S36; Fig. S1 | Original timing and resource harnesses depend on archived input and host bindings, launchers and records. C17 wall times refer to tests only. |
-| §§7.2, 9.2; S11.3, S21/Table S39 | Exact HDF/EHDF structural scores tested on toys. Matched real-reference contrasts are not recomputed. |
+| §§7.2, 9.2; S11.3, S21/Table S39 | Exact HDF/EHDF structural scores and descriptive fixed-reference metric CLI tested on toys. Matched real-reference contrasts are not recomputed. |
 | §9.2; S3/Tables S1–S2 and Fig. S2 | Original labels, splits, noisy release blocks, classifiers and inference artifacts are absent from the candidate. No fit or new result. |
-| §9.3 | See [availability wording](c17_code_availability.md). Review access and publication are pending author approval. |
+| §9.3 | See [availability wording](c18_availability.md). Review access and publication are pending author approval. |

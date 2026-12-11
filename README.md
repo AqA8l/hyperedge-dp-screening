@@ -1,9 +1,10 @@
 # Hyperedge-DP screening in hypergraphs
 
-This R30/C16 research companion implements finite-word PM, OCC, MF, HD-JOINT
+This R30 research companion implements finite-word PM, OCC, MF, HD-JOINT
 and HD-FASTJOINT, the public integer parameter checks, and the recovery-first
 single-seed Node-SIR-v2 evaluator. C17 adds hash-pinned graph conversion,
-registered cutoff arithmetic auditing, and HDF/EHDF reference scores. See the
+registered cutoff arithmetic auditing, and HDF/EHDF reference scores. C18
+adds a structural-score evaluation command on caller-supplied references. See the
 [R30 crosswalk and usage](docs/c17_reproduction.md) before interpreting a
 manuscript result. The C16 coverage matrix records historical baseline scope.
 
@@ -17,6 +18,7 @@ python -m pip install -r requirements.txt
 python -m pip check
 python -B scripts/verify.py
 python -B scripts/verify_c17.py
+python -B tests/c18_structural.py
 ```
 
 Run without `-O`. The checks replay 1,911 R30 artificial assertions and 90 public
@@ -51,6 +53,13 @@ Root scripts and CI wrap that snapshot. Runnable independent evaluation covers
 fresh fixed-reference summaries, including selector-only standard errors. It
 does not regenerate historical draw streams, simultaneous registered intervals
 or every manuscript table. No complete historical replay entry point is supplied.
+
+The separate registered R11 audit recomputes intervals from already generated
+fixed-reference aggregates. The authors report that an independent internal
+check reproduced all 80 registered R11 intervals from accepted R21 aggregates.
+Those aggregates are excluded from the repository. This check concerns
+arithmetic reproduction. The fresh-reference evaluator uses new references
+and estimates descriptive metrics.
 
 ## Privacy and distribution
 
